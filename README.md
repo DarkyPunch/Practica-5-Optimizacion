@@ -9,3 +9,8 @@ ANTES
 <img width="2559" height="1377" alt="inicial-rhi" src="https://github.com/user-attachments/assets/5f31e4a1-8b3c-47dc-bced-1c87ccda4412" />
 
 DESPUÉS
+<img width="2037" height="835" alt="image" src="https://github.com/user-attachments/assets/a8cf0c25-9f5a-4a61-bdf4-f4b442d88ecf" />
+
+CAMBIOS REALIZADOS
+
+Uso del bakeo de iluminación y luces estáticas, así como lightmaps de baja calidad para mejorar el rendimiento
